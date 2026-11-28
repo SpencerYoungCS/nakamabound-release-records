@@ -1,0 +1,207 @@
+{
+  "project": "NakamaBound simulator",
+  "domain": "spenceryoungcs.com",
+  "build": "eda2d5a7b",
+  "files": [
+    {
+      "path": "/nakamabound/assets/BotController-BGUvKmHB.js",
+      "sha256": "d787b6e58d70e46b84bcd5469eeeb64828ea31cc8813b7db59f5b29f6c6ca329"
+    },
+    {
+      "path": "/nakamabound/assets/CardCollectionView-i5QQkXyJ.js",
+      "sha256": "ffa32a9eecb3506f66f2e4eaa0b1b018c12569ac2dba481f78ae27272e3dfb63"
+    },
+    {
+      "path": "/nakamabound/assets/DeckBuilder-y1_Ynxag.js",
+      "sha256": "6d9d4ddad1b3408e92939e3481fa3bd9c5cd5683d3132887b0f852039efd5703"
+    },
+    {
+      "path": "/nakamabound/assets/DeckExportFormatChoice-C7YERv2f.js",
+      "sha256": "f3d11b19660103102cb647a427481667229506594c7b3d5375612547691e511e"
+    },
+    {
+      "path": "/nakamabound/assets/DeckLibrary-DEG1vvVH.js",
+      "sha256": "eb51e23a41b5989f049a44e193c40b2a90d2523e9bc021fb1c84859ae738c8b3"
+    },
+    {
+      "path": "/nakamabound/assets/DomainChip-sUBESmiJ.js",
+      "sha256": "366b45c7998fb14b100a29516fd328623eb833ec651d4ba776951b1d571cdfda"
+    },
+    {
+      "path": "/nakamabound/assets/ExcludeMark-mvps3eMv.js",
+      "sha256": "7fce7c60113562e097dd48e853578c1f064c71ea162cee2e56c9afef65b5f9ad"
+    },
+    {
+      "path": "/nakamabound/assets/GameBoard-Cud94FUM.js",
+      "sha256": "c8ed27e0f5ba528c3754f2fce234a5a3bd0b0f7d4a05db29c1381e2d16a63826"
+    },
+    {
+      "path": "/nakamabound/assets/HistoryView-DEAutxHC.js",
+      "sha256": "a1fade993996d04514ac1f897526dad7ad83325d0a8e7efefd010ef9433b56e3"
+    },
+    {
+      "path": "/nakamabound/assets/LimitedDeckBuilder-Cb05zO5D.js",
+      "sha256": "4640a9c91105fe3c9b1032b10a1a35b172564f7f9f919e269cc66301f7afbf1e"
+    },
+    {
+      "path": "/nakamabound/assets/LimitedScreen-CnPQMpoU.js",
+      "sha256": "b1c5c888d699e493435faad4e8f36d86867956800bc23a6543caae508fff387b"
+    },
+    {
+      "path": "/nakamabound/assets/MatchDetailView-QT7hzLp-.js",
+      "sha256": "bf001a721cd3988f9943148aab81a89d469d969bd46c652ec6bf6e809f491a36"
+    },
+    {
+      "path": "/nakamabound/assets/PlayFlashes-flXD9mfh.js",
+      "sha256": "f0aac070661b4012ba8f896016c0c499c2e448691264f6556c2726a021849b68"
+    },
+    {
+      "path": "/nakamabound/assets/ProfileView-yg4mY54o.js",
+      "sha256": "dbc27962b24e6c14385130a245a5f503bb6858a75e8f8c23b5f315292bd40f87"
+    },
+    {
+      "path": "/nakamabound/assets/PuzzleList-abhqAbh4.js",
+      "sha256": "2cf357c5696f1b648190cd16aabcd8a843c47c8c0e8a5d8869ab1138e23883d6"
+    },
+    {
+      "path": "/nakamabound/assets/QuickPlaySetup-BuWTErgX.js",
+      "sha256": "bc4501d428dd7f69c95cf3446e2582659876eab50679e93c4e40256202a390a7"
+    },
+    {
+      "path": "/nakamabound/assets/RankedScreen-BgwY8zMT.js",
+      "sha256": "92e01a3435d17d92f9af61060af185d533f609029a959d890d0db4093d7e9266"
+    },
+    {
+      "path": "/nakamabound/assets/ReplayEngine-DhensiA-.js",
+      "sha256": "fc52d6310362cf3ecd0805800fdb97271e9cf90d60a1455102a5793a12b3b8dc"
+    },
+    {
+      "path": "/nakamabound/assets/ReplayView-BjT9h6N6.js",
+      "sha256": "d82a5b2420a65719231410842839d0d57f66aecbb0e369b44749c6b4a360a8cf"
+    },
+    {
+      "path": "/nakamabound/assets/RulesEngine-ss0e1neb.js",
+      "sha256": "a8dc3f91544cf4008e07c09cf6104f8f35e6489625d44519ff7b542296b2668d"
+    },
+    {
+      "path": "/nakamabound/assets/SettingsPanel-Bt9fSuAD.js",
+      "sha256": "7dbef067c7817667a6cf6eb03eab5028477523dbf2a4c081b91b601febd07fd7"
+    },
+    {
+      "path": "/nakamabound/assets/ShareLinkButton-HoC3GO6O.js",
+      "sha256": "ac1a37bda4bdce95a04326dde79408ee4a99cb4f6700e6771356b1f3eb1ba528"
+    },
+    {
+      "path": "/nakamabound/assets/SideboardView-DFFbXO8a.js",
+      "sha256": "de9b641d66bb9a007139956630e4d1a50ff5e6d6fec081f714c467222e235ca1"
+    },
+    {
+      "path": "/nakamabound/assets/__vite-browser-external-BIHI7g3E.js",
+      "sha256": "82507b0bb9ac4affaeb17c40968d830cbd6d14a2ffa04d8994faf1a78e58e1b5"
+    },
+    {
+      "path": "/nakamabound/assets/advantage-BtG4Tf9B.js",
+      "sha256": "3d1a61131eef8d380fdf9385c62d12d214a36ad78a76703078500a04ad16c529"
+    },
+    {
+      "path": "/nakamabound/assets/advantageSeries-BRo2qeCc.js",
+      "sha256": "588ec193f0f8b76ce4aa8a843b7f1daaa83d8ed017d8f10746cdaf2783718501"
+    },
+    {
+      "path": "/nakamabound/assets/applyAction-Bj648bPK.js",
+      "sha256": "0e636a68e967479eda708be8e31fd0bc9d5d02d6135edcdb984d37dfa4903bae"
+    },
+    {
+      "path": "/nakamabound/assets/behind-the-tank-C3c4zQS7.js",
+      "sha256": "fd40025880bd0f4eb2e63d247660ac411550c74bcb434264e0aa7a046b3afad7"
+    },
+    {
+      "path": "/nakamabound/assets/botActionHelpers-DifYrnZt.js",
+      "sha256": "b39bed06007a8def97b14c0d083811449a624596586cca1fabaaef8eb2bc145f"
+    },
+    {
+      "path": "/nakamabound/assets/cardData-De4NNSLL.js",
+      "sha256": "8b70d87c1af9753ef8b8e6f2903e04f833af46aee5b89e28b529aac77a443d3b"
+    },
+    {
+      "path": "/nakamabound/assets/cardRating-BWijSjo5.js",
+      "sha256": "aca6cc0a3f29e67dcf1b5e99e15a128f92c9627e1a5c697feae876565ccb13e7"
+    },
+    {
+      "path": "/nakamabound/assets/caustic-gambit-BleOkdPn.js",
+      "sha256": "c3d54b6745473ae2f9e7e41d953e7fba9dc0e0c6ebb776ccd740d7eac8c9cd00"
+    },
+    {
+      "path": "/nakamabound/assets/clear-the-way-t07D1ffL.js",
+      "sha256": "e0c7d6724a79427a098e972bfba4b4933fb795f8fff0dbb91d863ce01d9139ef"
+    },
+    {
+      "path": "/nakamabound/assets/clientBuild-BnK1Uxsi.js",
+      "sha256": "a8d1f82293b52fa0bb995b255cf298adf0827ead22fc46f72d36a0b2fb09d29f"
+    },
+    {
+      "path": "/nakamabound/assets/decree-sweep-tUrZsEV7.js",
+      "sha256": "5706d16bbb9057870dfc38df700a2acff2802598800810a1b7209fde7c888536"
+    },
+    {
+      "path": "/nakamabound/assets/first-conquests-B3N5UnTX.js",
+      "sha256": "9f26021112ee62f764701bf730fb50a7ff40cf06b86ddd68fa705f9138b13937"
+    },
+    {
+      "path": "/nakamabound/assets/gameModes-BgcalGVM.js",
+      "sha256": "2d12c7cd6e4645f387d73f3fc86a5b5f0d662665f7761daff49290a6d3507b58"
+    },
+    {
+      "path": "/nakamabound/assets/hardSearch.worker-KHIcdVnH.js",
+      "sha256": "7547f32bbd27677dd601dba806a365bbada5bc8c432cd98a2dce84cf3220779f"
+    },
+    {
+      "path": "/nakamabound/assets/localStack-8CVdSpgk.js",
+      "sha256": "c49dc1f5b53703e464992725cfd8da101e05c49306947578b4571bb245e00377"
+    },
+    {
+      "path": "/nakamabound/assets/main-CIefh6Lq.js",
+      "sha256": "2e645890a1e576448a013682cbd2ce7464eedc4cd0dc5df329a6c7263279ec93"
+    },
+    {
+      "path": "/nakamabound/assets/monitor-CyQ4UdTD.js",
+      "sha256": "c8b1239fadef1810cdcb9bf87845f3f39e12e0e1456cdd25b90eed72dd974c8f"
+    },
+    {
+      "path": "/nakamabound/assets/replayFinalState-CiGPvm0A.js",
+      "sha256": "4d738173aac600e5a818dc3e50afd7301c5de8ac50ac676dd1ff7cb3116efc69"
+    },
+    {
+      "path": "/nakamabound/assets/ride-the-wind-Dq7jAiDQ.js",
+      "sha256": "490ac28c1d223af88627658e98162b05d0549d71048c16488f3e06c52763ebdf"
+    },
+    {
+      "path": "/nakamabound/assets/right-tool-CIwgLImF.js",
+      "sha256": "9e1c939063fe14768d1e9e831afe33508a0d25aa607744a5eca02a333e39f49b"
+    },
+    {
+      "path": "/nakamabound/assets/shield-math-yEj7XF_I.js",
+      "sha256": "c7396070f957da1b507ce1466db9a3e7bb4878ce16cbba2e310751f10f79ef61"
+    },
+    {
+      "path": "/nakamabound/assets/size-doesnt-matter-BK2vGFov.js",
+      "sha256": "1076d1a1528e1c741508fe7c9163327126776e70f910ee3b4ceec14521473337"
+    },
+    {
+      "path": "/nakamabound/assets/stunned-twin-lLG1Bc0e.js",
+      "sha256": "967189a0c16ed2d560e9308cd3b39e2471cd30435efcb4508e4d5775f03bfbb9"
+    },
+    {
+      "path": "/nakamabound/assets/the-last-point-D-2w87z4.js",
+      "sha256": "95bb72a08abb5e69063037e7fd926c0b19918756334559efe0a8ffc308f219ea"
+    },
+    {
+      "path": "/nakamabound/assets/two-for-one-blx-rWgG.js",
+      "sha256": "29c7e8dafc79fe666f6f524a4b8b298331297048839185d1187f48e0bdc19dfa"
+    },
+    {
+      "path": "/nakamabound/sw.js",
+      "sha256": "39af01416713476c1944ef0aef60565a86c0d40cb97c7f0170766a36529ef8cd"
+    }
+  ]
+}
